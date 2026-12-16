@@ -50,9 +50,3 @@ echo $?
 ```bash
 ros2 launch lab5_sim simulation.launch.py headless:=false
 ```
-
-## Документація
-
-Gazebo Harmonic: https://gazebosim.org/docs/harmonic/
-
-ROS 2 та Gazebo: https://github.com/gazebosim/ros_gz
